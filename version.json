@@ -1,9 +1,9 @@
 {
-  "version": "1.3.1",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.1/LiveBoxCaptchaTool-Setup-v1.3.1.exe",
-  "sha256": "ea779a47c7bd4e88da2c2b1f911596eb0e36ea3aa4afb1d16cdc3a7d5883663a",
-  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.1\n- Sửa tự động phát hiện CAPTCHA trên điện thoại: TikTok vẽ CAPTCHA trong WebView nên dumpsys không thấy; tool nay chụp màn hình và nhận dạng trực tiếp, chỉ quét khi TikTok đang mở.\n- Tự động bật mặc định, có nút \"Tự động\" trên header và trạng thái quét (số máy/số CAPTCHA/lần quét).\n- Sửa hiển thị cột \"Hành động\" trong bảng thiết bị (đủ chỗ cho nút Kiểm tra/Giải, hàng cao hơn).\n- Giữ nguyên: quota lượt giải, token, vân tay phần cứng, OTA, tray, thống kê.",
+  "version": "1.3.2",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.2/LiveBoxCaptchaTool-Setup-v1.3.2.exe",
+  "sha256": "876234109ed5d3c8de43a889d13acd63e3741b89b458b46563860124d8136682",
+  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.2\n- Sửa cài/cập nhật bị treo: bộ cài tự đóng adb.exe của tool trước khi ghi đè (tránh hộp thoại RestartManager).\n- Updater cũng dọn adb trước khi chạy bộ cài.\n- Giữ nguyên các thay đổi 1.3.1: tự động phát hiện CAPTCHA WebView trên điện thoại, cột Hành động.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.1\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.1/LiveBoxCaptchaTool-Setup-v1.3.1.exe\",\"sha256\":\"ea779a47c7bd4e88da2c2b1f911596eb0e36ea3aa4afb1d16cdc3a7d5883663a\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.1\\n- Sửa tự động phát hiện CAPTCHA trên điện thoại: TikTok vẽ CAPTCHA trong WebView nên dumpsys không thấy; tool nay chụp màn hình và nhận dạng trực tiếp, chỉ quét khi TikTok đang mở.\\n- Tự động bật mặc định, có nút \\\"Tự động\\\" trên header và trạng thái quét (số máy/số CAPTCHA/lần quét).\\n- Sửa hiển thị cột \\\"Hành động\\\" trong bảng thiết bị (đủ chỗ cho nút Kiểm tra/Giải, hàng cao hơn).\\n- Giữ nguyên: quota lượt giải, token, vân tay phần cứng, OTA, tray, thống kê.\",\"mandatory\":false,\"signedAtMs\":1797183933630}",
-  "signature": "MEUCIQCTPkTKV8xGO9DqfouvdNIDj6vgnR0oJSZRzqL0RhAzDQIgFyN3Q6JYG5w1+S1n4SIZ0zhxxm3X2Q8/Pq/7Uu+sf9U="
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.2\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.2/LiveBoxCaptchaTool-Setup-v1.3.2.exe\",\"sha256\":\"876234109ed5d3c8de43a889d13acd63e3741b89b458b46563860124d8136682\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.2\\n- Sửa cài/cập nhật bị treo: bộ cài tự đóng adb.exe của tool trước khi ghi đè (tránh hộp thoại RestartManager).\\n- Updater cũng dọn adb trước khi chạy bộ cài.\\n- Giữ nguyên các thay đổi 1.3.1: tự động phát hiện CAPTCHA WebView trên điện thoại, cột Hành động.\",\"mandatory\":false,\"signedAtMs\":1797184186586}",
+  "signature": "MEUCIAca4Fwpq9DDceUIDzC4/35CWElytW8u1ihmCRvT5bFzAiEArZ2use20fDm9nGE8vDQ2XoZnV8wUEntHFcrUJS5qqPk="
 }
