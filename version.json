@@ -1,9 +1,9 @@
 {
-  "version": "1.3.4",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.4/LiveBoxCaptchaTool-Setup-v1.3.4.exe",
-  "sha256": "cc4838fe1c3b62dfef31262a47f02fbbe10204a57ad8ea2e17324a4077bc63db",
-  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.4\n- OmoCaptcha chọn hình trên điện thoại: gửi ảnh crop đúng vùng challenge (theo tài liệu) và cộng offset vùng crop khi click.\n- Giữ nguyên bản sửa slider web/phone của 1.3.3.",
+  "version": "1.3.5",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.5/LiveBoxCaptchaTool-Setup-v1.3.5.exe",
+  "sha256": "0bced4c457367de3369b79db2f4cab2562eeef88844f7e4d7bad9a36447687b3",
+  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.5\n- Sửa lỗi \"không tìm thấy thẻ CAPTCHA\" trên điện thoại: ảnh CAPTCHA (trời/biển) quá mượt nên bộ dò theo texture bỏ sót.\n  Thêm fallback dò khung thẻ trắng, suy ra vùng ảnh + thanh trượt, và dò núm kéo màu xám.\n- Đã test với ảnh chụp thật 1080x2640: tìm đúng thẻ, núm kéo và kéo đúng quãng Omo trả về.\n- Giữ nguyên các sửa Omo 1.3.3/1.3.4.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.4\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.4/LiveBoxCaptchaTool-Setup-v1.3.4.exe\",\"sha256\":\"cc4838fe1c3b62dfef31262a47f02fbbe10204a57ad8ea2e17324a4077bc63db\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.4\\n- OmoCaptcha chọn hình trên điện thoại: gửi ảnh crop đúng vùng challenge (theo tài liệu) và cộng offset vùng crop khi click.\\n- Giữ nguyên bản sửa slider web/phone của 1.3.3.\",\"mandatory\":false,\"signedAtMs\":1797184609931}",
-  "signature": "MEYCIQCKfwmLvM/mDpVRHuj4kP94ruaqquW/7Iq2w6GeoO5HmwIhALLCj2/A8L/YCbmE9Xwq3Ghaa1OSrwZLAsxJL7Z07eKN"
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.5\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.5/LiveBoxCaptchaTool-Setup-v1.3.5.exe\",\"sha256\":\"0bced4c457367de3369b79db2f4cab2562eeef88844f7e4d7bad9a36447687b3\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.5\\n- Sửa lỗi \\\"không tìm thấy thẻ CAPTCHA\\\" trên điện thoại: ảnh CAPTCHA (trời/biển) quá mượt nên bộ dò theo texture bỏ sót.\\n  Thêm fallback dò khung thẻ trắng, suy ra vùng ảnh + thanh trượt, và dò núm kéo màu xám.\\n- Đã test với ảnh chụp thật 1080x2640: tìm đúng thẻ, núm kéo và kéo đúng quãng Omo trả về.\\n- Giữ nguyên các sửa Omo 1.3.3/1.3.4.\",\"mandatory\":false,\"signedAtMs\":1797185116909}",
+  "signature": "MEQCIDN9bRv/JiqCyiynfqPrjHDQ+Zu3JdNYYptY6Qz3Nt5FAiAQPr5p633pCbheAlMSHGixkwqCV7Vnq4VQNFE+PPw1Bg=="
 }
