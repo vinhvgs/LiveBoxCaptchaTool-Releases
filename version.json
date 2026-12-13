@@ -1,9 +1,9 @@
 {
-  "version": "1.3.7",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.7/LiveBoxCaptchaTool-Setup-v1.3.7.exe",
-  "sha256": "5b22f1a3dd0f12402d95d9941423d001cdd00d5dda5bd065967b2930ce3dd571",
-  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.7\n- Thêm bộ giải AI 9Router (OpenAI-compatible vision) cho CAPTCHA kéo thả.\n  * Cấu hình Base URL (mặc định http://localhost:20128/v1), model (mặc định ds/deepseek-v4.1-flash), API key (DPAPI).\n  * Tool chỉ gửi ảnh vùng CAPTCHA, nhận bbox mảnh ghép/ô khuyết rồi kéo núm đúng quãng.\n  * AI lỗi/timeout tự quay về engine nội bộ; có nút \"Kiểm tra 9Router\".\n- Giữ nguyên: local fallback, OmoCaptcha tuỳ chọn, quota/token, OTA.",
+  "version": "1.3.8",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.8/LiveBoxCaptchaTool-Setup-v1.3.8.exe",
+  "sha256": "5acf40d4bcb07fb37008d4a1b94e7af75d72488271b9c0445a823cb07c94b127",
+  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.8\n- Cài đặt cuộn được: mục AI 9Router không còn bị che ở cuối trang.\n- AI 9Router có ô Base URL, API key và nút \"Tải model\": tự lấy danh sách model vision từ 9Router, chọn trong dropdown (hoặc gõ tay).\n- Chọn model xong lưu tự động; nút \"Kiểm tra 9Router\" xác nhận model tồn tại.\n- Giữ nguyên solver local/Omo và fallback.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.7\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.7/LiveBoxCaptchaTool-Setup-v1.3.7.exe\",\"sha256\":\"5b22f1a3dd0f12402d95d9941423d001cdd00d5dda5bd065967b2930ce3dd571\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.7\\n- Thêm bộ giải AI 9Router (OpenAI-compatible vision) cho CAPTCHA kéo thả.\\n  * Cấu hình Base URL (mặc định http://localhost:20128/v1), model (mặc định ds/deepseek-v4.1-flash), API key (DPAPI).\\n  * Tool chỉ gửi ảnh vùng CAPTCHA, nhận bbox mảnh ghép/ô khuyết rồi kéo núm đúng quãng.\\n  * AI lỗi/timeout tự quay về engine nội bộ; có nút \\\"Kiểm tra 9Router\\\".\\n- Giữ nguyên: local fallback, OmoCaptcha tuỳ chọn, quota/token, OTA.\",\"mandatory\":false,\"signedAtMs\":1797204773136}",
-  "signature": "MEUCIEyp2Vhkp4MlY2zoq+Et8l6CSwUDHRiE6tyKepurj0wnAiEAsLO9jo4nsydnJRqoYEjnjMbtHeUG/k8uwjcb7HNL9dg="
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.8\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.8/LiveBoxCaptchaTool-Setup-v1.3.8.exe\",\"sha256\":\"5acf40d4bcb07fb37008d4a1b94e7af75d72488271b9c0445a823cb07c94b127\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.8\\n- Cài đặt cuộn được: mục AI 9Router không còn bị che ở cuối trang.\\n- AI 9Router có ô Base URL, API key và nút \\\"Tải model\\\": tự lấy danh sách model vision từ 9Router, chọn trong dropdown (hoặc gõ tay).\\n- Chọn model xong lưu tự động; nút \\\"Kiểm tra 9Router\\\" xác nhận model tồn tại.\\n- Giữ nguyên solver local/Omo và fallback.\",\"mandatory\":false,\"signedAtMs\":1797205143897}",
+  "signature": "MEYCIQCi3mCmCsH72fKFb68XnAb7CWAQnsQf8wO9w3QqqKkliQIhAPdYpn9lL+RBAteKoDC5RMvmokZCwrGSXFiLrU0uQanA"
 }
