@@ -1,0 +1,9 @@
+{
+  "version": "1.2.1",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.2.1/LiveBoxCaptchaTool-Setup-v1.2.1.exe",
+  "sha256": "49d976e9b7507b6f86648431cf0e7a8393f9fbfe02dde7ae2dc7a6616610775d",
+  "releaseNotes": "LiveBox CAPTCHA Solver v1.2.1\n- Giao diện mới: sidebar hiện đại, 4 trang Studio / Thiết bị / Cài đặt / Bản quyền, nhật ký thu gọn.\n- Hiển thị số dư OmoCaptcha ngay trên header, tự kiểm tra khi mở tool và khi đổi dịch vụ.\n- Admin bản quyền mới: KPI, quản lý key, thiết bị, binary hợp lệ và nhật ký bảo mật.\n- Tăng cường chống bypass: máy chủ kiểm tra SHA-256 binary theo phiên bản, chống replay, heartbeat 5 phút, offline tối đa 48 giờ.\n- Tự động cập nhật OTA: kiểm tra bản mới, xác thực chữ ký + SHA-256 rồi cài silent.",
+  "mandatory": false,
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.2.1\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.2.1/LiveBoxCaptchaTool-Setup-v1.2.1.exe\",\"sha256\":\"49d976e9b7507b6f86648431cf0e7a8393f9fbfe02dde7ae2dc7a6616610775d\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.2.1\\n- Giao diện mới: sidebar hiện đại, 4 trang Studio / Thiết bị / Cài đặt / Bản quyền, nhật ký thu gọn.\\n- Hiển thị số dư OmoCaptcha ngay trên header, tự kiểm tra khi mở tool và khi đổi dịch vụ.\\n- Admin bản quyền mới: KPI, quản lý key, thiết bị, binary hợp lệ và nhật ký bảo mật.\\n- Tăng cường chống bypass: máy chủ kiểm tra SHA-256 binary theo phiên bản, chống replay, heartbeat 5 phút, offline tối đa 48 giờ.\\n- Tự động cập nhật OTA: kiểm tra bản mới, xác thực chữ ký + SHA-256 rồi cài silent.\",\"mandatory\":false,\"signedAtMs\":1797180433558}",
+  "signature": "MEQCIFeZbSHvuddm/SR6O/Rf3hKaG7QCCd/6szmjUyKO4lxuAiBCtL6bk6wXat5N/hUI3s8bJ9scOyLkbxSrtDcRYT+o7w=="
+}
