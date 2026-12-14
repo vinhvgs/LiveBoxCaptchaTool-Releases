@@ -1,9 +1,9 @@
 {
-  "version": "2.0.2",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.2/LiveBoxCaptchaTool-Setup-v2.0.2.exe",
-  "sha256": "7fda2e6b4d502429fd9a29de4e65d0ccf158fdd570ef924c01175d68608f0ea7",
-  "releaseNotes": "LiveBox CAPTCHA Solver v2.0.2\n- Giao diện sáng, hiện đại; logo + chữ \"Captcha\" đỏ.\n- Hiển thị bản quyền: key (che), thiết bị, hạn dùng, trạng thái.\n- Tự phát hiện LIVE Studio mất kết nối: banner + hộp thoại nhắc mở lại.\n- Tối ưu khởi động: import CDP/solver theo nhu cầu, không nạp OCR/ADB khi mở tool.\n- Installer tự xoá _internal cũ khi nâng cấp để tránh lỗi bundle.",
+  "version": "2.0.3",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.3/LiveBoxCaptchaTool-Setup-v2.0.3.exe",
+  "sha256": "1230be8b9308540aa448e3e4e896b4da89ee5c22ad67d1cafe71e6bc14b0eb44",
+  "releaseNotes": "LiveBox CAPTCHA Solver v2.0.3\n- Kiểm tra kết nối LIVE Studio bằng socket 0.35s, không chặn UI.\n- Giữ giao diện sáng, logo + Captcha đỏ, hiển thị bản quyền, cảnh báo mất kết nối.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.0.2\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.2/LiveBoxCaptchaTool-Setup-v2.0.2.exe\",\"sha256\":\"7fda2e6b4d502429fd9a29de4e65d0ccf158fdd570ef924c01175d68608f0ea7\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.0.2\\n- Giao diện sáng, hiện đại; logo + chữ \\\"Captcha\\\" đỏ.\\n- Hiển thị bản quyền: key (che), thiết bị, hạn dùng, trạng thái.\\n- Tự phát hiện LIVE Studio mất kết nối: banner + hộp thoại nhắc mở lại.\\n- Tối ưu khởi động: import CDP/solver theo nhu cầu, không nạp OCR/ADB khi mở tool.\\n- Installer tự xoá _internal cũ khi nâng cấp để tránh lỗi bundle.\",\"mandatory\":false,\"signedAtMs\":1797223523563}",
-  "signature": "MEQCIBf/bz4YGpuhi/UD+RUKH6CqFWRmcDC7rB3VVPGZIivZAiAuB0stX9j3bow5ykD9mLKxMSvjXIpzdo96BuCPIkc8oQ=="
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.0.3\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.3/LiveBoxCaptchaTool-Setup-v2.0.3.exe\",\"sha256\":\"1230be8b9308540aa448e3e4e896b4da89ee5c22ad67d1cafe71e6bc14b0eb44\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.0.3\\n- Kiểm tra kết nối LIVE Studio bằng socket 0.35s, không chặn UI.\\n- Giữ giao diện sáng, logo + Captcha đỏ, hiển thị bản quyền, cảnh báo mất kết nối.\",\"mandatory\":false,\"signedAtMs\":1797223669396}",
+  "signature": "MEYCIQDdeGu+FcLTBeHfV6YAwvHuepAoIzd4joWSm5AS5m/F9QIhALxsl9MGyqclJ4lu3FQjbThFB4bs9R2gaJjfwxsSdY4R"
 }
