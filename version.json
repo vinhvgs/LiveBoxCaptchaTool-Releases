@@ -1,9 +1,9 @@
 {
-  "version": "1.3.9",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.9/LiveBoxCaptchaTool-Setup-v1.3.9.exe",
-  "sha256": "2e51129291228275e977e74c428d13f624b80e5003b63f67e7fbb733e9cf3420",
-  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.9\n- Sửa phát hiện CAPTCHA sai:\n  * Điện thoại: chỉ xét cửa sổ của TikTok (musically/trill/aweme); bỏ qua app/tool khác có chữ \"captcha\" trong tên.\n  * LIVE Studio: phải xác nhận khung hình có thẻ CAPTCHA thật (layout/photo/track) trước khi báo; OCR chỉ là tín hiệu phụ.\n- Giữ nguyên solver local/Omo/AI 9Router.",
+  "version": "1.3.10",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.10/LiveBoxCaptchaTool-Setup-v1.3.10.exe",
+  "sha256": "a23e3409a7738a7059196901e68dfab130b67f1ae1f77b949fffcaf71b95bd12",
+  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.10\n- Sửa lỗi \"AI 9Router: AI trả thiếu bbox\":\n  * Chấp nhận nhiều định dạng JSON: piece/hole, puzzle/gap, mảng [x,y,w,h], x1/y1/x2/y2, hoặc chỉ dx.\n  * Tăng max_tokens 1200/1800 và retry 1 lần khi JSON thiếu/không đọc được.\n  * Báo kèm raw JSON ngắn khi vẫn lỗi để biết model trả gì.\n- Giữ nguyên phát hiện captcha 1.3.9, solver local/Omo.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.9\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.9/LiveBoxCaptchaTool-Setup-v1.3.9.exe\",\"sha256\":\"2e51129291228275e977e74c428d13f624b80e5003b63f67e7fbb733e9cf3420\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.9\\n- Sửa phát hiện CAPTCHA sai:\\n  * Điện thoại: chỉ xét cửa sổ của TikTok (musically/trill/aweme); bỏ qua app/tool khác có chữ \\\"captcha\\\" trong tên.\\n  * LIVE Studio: phải xác nhận khung hình có thẻ CAPTCHA thật (layout/photo/track) trước khi báo; OCR chỉ là tín hiệu phụ.\\n- Giữ nguyên solver local/Omo/AI 9Router.\",\"mandatory\":false,\"signedAtMs\":1797209425701}",
-  "signature": "MEYCIQCHmuXXuY1bvaN0k+ZaZ7xKDlwU1atCqyFsGxiSxP6p7AIhALoND4t090/ewv1JuHWztp4Yq1S6vlMzB2tKf/zIYP5j"
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.10\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.10/LiveBoxCaptchaTool-Setup-v1.3.10.exe\",\"sha256\":\"a23e3409a7738a7059196901e68dfab130b67f1ae1f77b949fffcaf71b95bd12\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.10\\n- Sửa lỗi \\\"AI 9Router: AI trả thiếu bbox\\\":\\n  * Chấp nhận nhiều định dạng JSON: piece/hole, puzzle/gap, mảng [x,y,w,h], x1/y1/x2/y2, hoặc chỉ dx.\\n  * Tăng max_tokens 1200/1800 và retry 1 lần khi JSON thiếu/không đọc được.\\n  * Báo kèm raw JSON ngắn khi vẫn lỗi để biết model trả gì.\\n- Giữ nguyên phát hiện captcha 1.3.9, solver local/Omo.\",\"mandatory\":false,\"signedAtMs\":1797210136393}",
+  "signature": "MEYCIQCjydVPaCYWzc1TgYpjIoo5wWgH3O2tfQECJQWw+CTjlgIhAIgrhj2J2cO46xjlJtGzt0KhGu5D0rIzx/6h39GzCA6h"
 }
