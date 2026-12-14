@@ -1,9 +1,9 @@
 {
-  "version": "2.0.1",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.1/LiveBoxCaptchaTool-Setup-v2.0.1.exe",
-  "sha256": "8ec377a417c2b94836f4c505bc3517a568e1f6c937420dbc9bf03e5d07e7ec43",
-  "releaseNotes": "LiveBox CAPTCHA Solver v2.0.1\n- Bật DOM domain trong CDP để đọc iframe/cửa sổ CAPTCHA.\n- Giữ kiến trúc v2: LIVE Studio + CDP, bỏ hoàn toàn ADB.",
+  "version": "2.0.2",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.2/LiveBoxCaptchaTool-Setup-v2.0.2.exe",
+  "sha256": "7fda2e6b4d502429fd9a29de4e65d0ccf158fdd570ef924c01175d68608f0ea7",
+  "releaseNotes": "LiveBox CAPTCHA Solver v2.0.2\n- Giao diện sáng, hiện đại; logo + chữ \"Captcha\" đỏ.\n- Hiển thị bản quyền: key (che), thiết bị, hạn dùng, trạng thái.\n- Tự phát hiện LIVE Studio mất kết nối: banner + hộp thoại nhắc mở lại.\n- Tối ưu khởi động: import CDP/solver theo nhu cầu, không nạp OCR/ADB khi mở tool.\n- Installer tự xoá _internal cũ khi nâng cấp để tránh lỗi bundle.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.0.1\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.1/LiveBoxCaptchaTool-Setup-v2.0.1.exe\",\"sha256\":\"8ec377a417c2b94836f4c505bc3517a568e1f6c937420dbc9bf03e5d07e7ec43\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.0.1\\n- Bật DOM domain trong CDP để đọc iframe/cửa sổ CAPTCHA.\\n- Giữ kiến trúc v2: LIVE Studio + CDP, bỏ hoàn toàn ADB.\",\"mandatory\":false,\"signedAtMs\":1797222695693}",
-  "signature": "MEUCIQCfEgsNNIjEQzGqp5QlJFqvWS+kuDAOlhWmoHVIw+8TdAIgCHd4gKUzpmDP7HKUio19ZCpibQEUUhbKtXDQke+uHSo="
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.0.2\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.2/LiveBoxCaptchaTool-Setup-v2.0.2.exe\",\"sha256\":\"7fda2e6b4d502429fd9a29de4e65d0ccf158fdd570ef924c01175d68608f0ea7\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.0.2\\n- Giao diện sáng, hiện đại; logo + chữ \\\"Captcha\\\" đỏ.\\n- Hiển thị bản quyền: key (che), thiết bị, hạn dùng, trạng thái.\\n- Tự phát hiện LIVE Studio mất kết nối: banner + hộp thoại nhắc mở lại.\\n- Tối ưu khởi động: import CDP/solver theo nhu cầu, không nạp OCR/ADB khi mở tool.\\n- Installer tự xoá _internal cũ khi nâng cấp để tránh lỗi bundle.\",\"mandatory\":false,\"signedAtMs\":1797223523563}",
+  "signature": "MEQCIBf/bz4YGpuhi/UD+RUKH6CqFWRmcDC7rB3VVPGZIivZAiAuB0stX9j3bow5ykD9mLKxMSvjXIpzdo96BuCPIkc8oQ=="
 }
