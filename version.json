@@ -1,9 +1,9 @@
 {
-  "version": "2.0.4",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.4/LiveBoxCaptchaTool-Setup-v2.0.4.exe",
-  "sha256": "77c47f3a5c9c6ce9a368ac059a1f053628081fedb67c4e1fdc3374ad71f985ad",
-  "releaseNotes": "LiveBox CAPTCHA Solver v2.0.4\n- Thêm OTA: tự kiểm tra manifest có chữ ký khi khởi động, báo bản mới, tải setup + xác thực SHA-256 rồi cài.\n- Nút \"Cập nhật\" trong giao diện để kiểm tra thủ công.\n- Hộp thoại cập nhật giao diện sáng, đồng bộ v2.",
+  "version": "2.0.5",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.5/LiveBoxCaptchaTool-Setup-v2.0.5.exe",
+  "sha256": "e2f44ad6ac5e6e1d2cada2a9ac333d71f3217d6b91bbc56e8bc15c69774daaf9",
+  "releaseNotes": "LiveBox CAPTCHA Solver v2.0.5\n- Sửa hiển thị bản quyền: key không có hạn ghi \"Không giới hạn\" thay vì \"chưa kích hoạt\".\n- Hiển thị số máy đang dùng / giới hạn (ví dụ 1/50 máy).",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.0.4\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.4/LiveBoxCaptchaTool-Setup-v2.0.4.exe\",\"sha256\":\"77c47f3a5c9c6ce9a368ac059a1f053628081fedb67c4e1fdc3374ad71f985ad\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.0.4\\n- Thêm OTA: tự kiểm tra manifest có chữ ký khi khởi động, báo bản mới, tải setup + xác thực SHA-256 rồi cài.\\n- Nút \\\"Cập nhật\\\" trong giao diện để kiểm tra thủ công.\\n- Hộp thoại cập nhật giao diện sáng, đồng bộ v2.\",\"mandatory\":false,\"signedAtMs\":1797224312694}",
-  "signature": "MEQCIEtkqeWnqY+ADue5VEQXB+RmYMY2Rn2u/CwSX0lGT3PuAiAwvcaRBFIRcp2xfExD9kd63N/zQFOXEsAZm5NGKyHZ0w=="
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.0.5\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.5/LiveBoxCaptchaTool-Setup-v2.0.5.exe\",\"sha256\":\"e2f44ad6ac5e6e1d2cada2a9ac333d71f3217d6b91bbc56e8bc15c69774daaf9\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.0.5\\n- Sửa hiển thị bản quyền: key không có hạn ghi \\\"Không giới hạn\\\" thay vì \\\"chưa kích hoạt\\\".\\n- Hiển thị số máy đang dùng / giới hạn (ví dụ 1/50 máy).\",\"mandatory\":false,\"signedAtMs\":1797224700291}",
+  "signature": "MEQCIDmA9ie+D6d4pCZcQuj0f97sYz2t5kP3/YdMlgkN/jDqAiBrUr4RtscdS6RparxAA4j2UhwgrNHTtaOf41gOA+muIA=="
 }
