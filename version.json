@@ -1,9 +1,9 @@
 {
-  "version": "1.3.21",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.21/LiveBoxCaptchaTool-Setup-v1.3.21.exe",
-  "sha256": "f15c2631c1bb138433d160d678c3154f46cc37404fa4bf413d2219f2dd2a9766",
-  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.21\n- Thêm chọn kiểu vuốt điện thoại: Tự động / scrcpy / uiautomator2 / input swipe (Cài đặt).\n- Debug ghi rõ gesture_mode, used_scrcpy, used_u2 để biết lần đó dùng cách nào.\n- Giữ scrcpy control, căn cạnh trái, xác minh 5 lần.",
+  "version": "1.3.22",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.22/LiveBoxCaptchaTool-Setup-v1.3.22.exe",
+  "sha256": "9ca570d610d850571699b049776a8571dca1f5d8421dddc0cb7c936c42b97131",
+  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.22\n- Bỏ hoàn toàn chế độ giải CAPTCHA qua ADB (nút Giải, watchdog, chọn kiểu vuốt).\n- Tab Thiết bị ADB chỉ còn kiểm tra thiết bị.\n- Tập trung vào LIVE Studio: chụp cửa sổ + OCR + layout + mô phỏng chuột.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.21\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.21/LiveBoxCaptchaTool-Setup-v1.3.21.exe\",\"sha256\":\"f15c2631c1bb138433d160d678c3154f46cc37404fa4bf413d2219f2dd2a9766\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.21\\n- Thêm chọn kiểu vuốt điện thoại: Tự động / scrcpy / uiautomator2 / input swipe (Cài đặt).\\n- Debug ghi rõ gesture_mode, used_scrcpy, used_u2 để biết lần đó dùng cách nào.\\n- Giữ scrcpy control, căn cạnh trái, xác minh 5 lần.\",\"mandatory\":false,\"signedAtMs\":1797220359294}",
-  "signature": "MEYCIQCZfkZcwG9O1G6Pl6+NjPHznxgsvmCkFbEyJtWu04WoWwIhAIr008LF9NOI2WRyVmtYpArwaL/BdlvBrP3/1/kZAtuu"
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.22\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.22/LiveBoxCaptchaTool-Setup-v1.3.22.exe\",\"sha256\":\"9ca570d610d850571699b049776a8571dca1f5d8421dddc0cb7c936c42b97131\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.22\\n- Bỏ hoàn toàn chế độ giải CAPTCHA qua ADB (nút Giải, watchdog, chọn kiểu vuốt).\\n- Tab Thiết bị ADB chỉ còn kiểm tra thiết bị.\\n- Tập trung vào LIVE Studio: chụp cửa sổ + OCR + layout + mô phỏng chuột.\",\"mandatory\":false,\"signedAtMs\":1797221041353}",
+  "signature": "MEQCIA+yPt+DDUYdiNgllaGq7PRuoB6FtQle/tF2OjRPjf89AiBd4pBeOKH0JjXdJVQjhS0HulLl8aUEr/EqI1uJBC3/Eg=="
 }
