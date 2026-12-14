@@ -1,9 +1,9 @@
 {
-  "version": "1.3.16",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.16/LiveBoxCaptchaTool-Setup-v1.3.16.exe",
-  "sha256": "b025e4f8cea9f4e6209a7398308f17ff5ff07b9fd192bdfa904394ab96120caf",
-  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.16\n- ADB: thay chuỗi input motionevent (nhiều process, timestamp rời rạc) bằng một cú input swipe native liền mạch cho CAPTCHA kéo thả.\n  * Vẫn giữ humanized motionevent làm fallback nếu swipe lỗi.\n  * Giữ mốc 150ms trước khi nhấc và xác minh 5 lần/2.8s.\n- Debug before/after + ui.xml vẫn lưu khi thất bại.",
+  "version": "1.3.17",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.17/LiveBoxCaptchaTool-Setup-v1.3.17.exe",
+  "sha256": "060e1620ce73f421b104c3efb44f024d337d14f0f7cf6facd5cd35a9a08d6d80",
+  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.17\n- ADB: dùng uiautomator2 (instrumentation, chạy u2 server trên điện thoại) để vuốt CAPTCHA thay vì `input` shell.\n  * Không build/không sửa APK; chỉ cài u2 server tự động qua ADB khi kết nối.\n  * Nếu uiautomator2 lỗi, fallback `input swipe` rồi motionevent.\n- Giữ xác minh 5 lần/2.8s, debug before/after/ui.xml, nút Local thuần.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.16\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.16/LiveBoxCaptchaTool-Setup-v1.3.16.exe\",\"sha256\":\"b025e4f8cea9f4e6209a7398308f17ff5ff07b9fd192bdfa904394ab96120caf\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.16\\n- ADB: thay chuỗi input motionevent (nhiều process, timestamp rời rạc) bằng một cú input swipe native liền mạch cho CAPTCHA kéo thả.\\n  * Vẫn giữ humanized motionevent làm fallback nếu swipe lỗi.\\n  * Giữ mốc 150ms trước khi nhấc và xác minh 5 lần/2.8s.\\n- Debug before/after + ui.xml vẫn lưu khi thất bại.\",\"mandatory\":false,\"signedAtMs\":1797217554547}",
-  "signature": "MEYCIQDu+7Ca7OcrI7CzeVDSLzf2dDmHFIQkHomnB05YhZeTdAIhANH37azRr57cA625QjHkKj4icNc+VvAJj2jHko2OFzYA"
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.17\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.17/LiveBoxCaptchaTool-Setup-v1.3.17.exe\",\"sha256\":\"060e1620ce73f421b104c3efb44f024d337d14f0f7cf6facd5cd35a9a08d6d80\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.17\\n- ADB: dùng uiautomator2 (instrumentation, chạy u2 server trên điện thoại) để vuốt CAPTCHA thay vì `input` shell.\\n  * Không build/không sửa APK; chỉ cài u2 server tự động qua ADB khi kết nối.\\n  * Nếu uiautomator2 lỗi, fallback `input swipe` rồi motionevent.\\n- Giữ xác minh 5 lần/2.8s, debug before/after/ui.xml, nút Local thuần.\",\"mandatory\":false,\"signedAtMs\":1797218305524}",
+  "signature": "MEQCIFJh1TQFBDgWEDNKIOmRGsKS/nfp1hip3NXgGcyCRHfhAiAtSzVRapkMFDhUismgWvaZVOAqauzV1+J8cxBYNekzpw=="
 }
