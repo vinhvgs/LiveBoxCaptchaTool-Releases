@@ -1,9 +1,9 @@
 {
-  "version": "1.3.22",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.22/LiveBoxCaptchaTool-Setup-v1.3.22.exe",
-  "sha256": "9ca570d610d850571699b049776a8571dca1f5d8421dddc0cb7c936c42b97131",
-  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.22\n- Bỏ hoàn toàn chế độ giải CAPTCHA qua ADB (nút Giải, watchdog, chọn kiểu vuốt).\n- Tab Thiết bị ADB chỉ còn kiểm tra thiết bị.\n- Tập trung vào LIVE Studio: chụp cửa sổ + OCR + layout + mô phỏng chuột.",
+  "version": "2.0.0",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.0/LiveBoxCaptchaTool-Setup-v2.0.0.exe",
+  "sha256": "7c964c148467d25ae535e2336c1eb076c0cae0529774e7ebe5af79998fdac380",
+  "releaseNotes": "LiveBox CAPTCHA Solver v2.0.0 — xây lại theo hướng CDP\n- Bỏ hoàn toàn giải CAPTCHA qua ADB/điện thoại.\n- LIVE Studio: mở kèm --remote-debugging-port qua UAC, đọc DOM bằng Chrome DevTools Protocol.\n- Lấy toạ độ ảnh CAPTCHA/nút kéo từ DOM, kéo bằng Input.dispatchMouseEvent (chuột thật).\n- Tự phát hiện CAPTCHA trong DOM, tự giải; có nút Kết nối/Chẩn đoán DOM.\n- Giao diện mới tối giản cho v2.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.22\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.22/LiveBoxCaptchaTool-Setup-v1.3.22.exe\",\"sha256\":\"9ca570d610d850571699b049776a8571dca1f5d8421dddc0cb7c936c42b97131\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.22\\n- Bỏ hoàn toàn chế độ giải CAPTCHA qua ADB (nút Giải, watchdog, chọn kiểu vuốt).\\n- Tab Thiết bị ADB chỉ còn kiểm tra thiết bị.\\n- Tập trung vào LIVE Studio: chụp cửa sổ + OCR + layout + mô phỏng chuột.\",\"mandatory\":false,\"signedAtMs\":1797221041353}",
-  "signature": "MEQCIA+yPt+DDUYdiNgllaGq7PRuoB6FtQle/tF2OjRPjf89AiBd4pBeOKH0JjXdJVQjhS0HulLl8aUEr/EqI1uJBC3/Eg=="
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.0.0\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.0/LiveBoxCaptchaTool-Setup-v2.0.0.exe\",\"sha256\":\"7c964c148467d25ae535e2336c1eb076c0cae0529774e7ebe5af79998fdac380\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.0.0 — xây lại theo hướng CDP\\n- Bỏ hoàn toàn giải CAPTCHA qua ADB/điện thoại.\\n- LIVE Studio: mở kèm --remote-debugging-port qua UAC, đọc DOM bằng Chrome DevTools Protocol.\\n- Lấy toạ độ ảnh CAPTCHA/nút kéo từ DOM, kéo bằng Input.dispatchMouseEvent (chuột thật).\\n- Tự phát hiện CAPTCHA trong DOM, tự giải; có nút Kết nối/Chẩn đoán DOM.\\n- Giao diện mới tối giản cho v2.\",\"mandatory\":false,\"signedAtMs\":1797222553889}",
+  "signature": "MEQCIE5HIqsUcVp9c7kK4fZYuZH1PmmWMyUEeXCcUu5Uh8S2AiAM2ifHNGZVtNC/lpkIdTtSsNVwudkCCpAbuNsruXNKeA=="
 }
