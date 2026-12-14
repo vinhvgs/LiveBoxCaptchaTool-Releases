@@ -1,9 +1,11 @@
 {
-  "version": "2.0.8",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.8/LiveBoxCaptchaTool-Setup-v2.0.8.exe",
-  "sha256": "9835b4f01f4fb849a8afbad09310ca158dbbeb47b61a673898bac669177bf1ed",
-  "releaseNotes": "LiveBox CAPTCHA Solver v2.0.8\n- Giao diện gọn dạng thẻ card dọc giống LiveBoxManager: kết nối, tự động, bản quyền, nhật ký.\n- Cửa sổ hẹp 560px, bố cục một cột, nút và thiết lập gọn hơn.",
+  "version": "2.1.0",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.1.0/LiveBoxCaptchaTool-Setup-v2.1.0.exe",
+  "sha256": "8c7da8bd9e84d5acede58e32a2585c07fad6ec4e589246c8b206fdf25cb557ff",
+  "releaseNotes": "LiveBox CAPTCHA Solver v2.1.0\n- Bắt CAPTCHA tức thì bằng CDP event (MutationObserver/binding), giữ quét dự phòng.\n- OTA portable: tải ZIP, xác thực SHA-256, tự thay file và khởi động lại (không dùng setup/Temp).\n- Thống kê giải thành công/thất bại + thông báo tray.\n- Quản lý bản quyền: số lượt/ngày, đồng bộ, gỡ key khỏi máy.\n- Bảo mật CDP: chỉ loopback, bỏ wildcard origin, cổng ngẫu nhiên cho cài mới.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.0.8\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.8/LiveBoxCaptchaTool-Setup-v2.0.8.exe\",\"sha256\":\"9835b4f01f4fb849a8afbad09310ca158dbbeb47b61a673898bac669177bf1ed\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.0.8\\n- Giao diện gọn dạng thẻ card dọc giống LiveBoxManager: kết nối, tự động, bản quyền, nhật ký.\\n- Cửa sổ hẹp 560px, bố cục một cột, nút và thiết lập gọn hơn.\",\"mandatory\":false,\"signedAtMs\":1797228087634}",
-  "signature": "MEQCIBkU+OcLn9UT/ov2xAUdsJQZh6HjAp4H1bg/F2g4cZkLAiAFTi5kUnM9soSKDQt9zdZKkpGvd2zY7nDDBPnf4VRw5Q=="
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.1.0\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.1.0/LiveBoxCaptchaTool-Setup-v2.1.0.exe\",\"sha256\":\"8c7da8bd9e84d5acede58e32a2585c07fad6ec4e589246c8b206fdf25cb557ff\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.1.0\\n- Bắt CAPTCHA tức thì bằng CDP event (MutationObserver/binding), giữ quét dự phòng.\\n- OTA portable: tải ZIP, xác thực SHA-256, tự thay file và khởi động lại (không dùng setup/Temp).\\n- Thống kê giải thành công/thất bại + thông báo tray.\\n- Quản lý bản quyền: số lượt/ngày, đồng bộ, gỡ key khỏi máy.\\n- Bảo mật CDP: chỉ loopback, bỏ wildcard origin, cổng ngẫu nhiên cho cài mới.\",\"mandatory\":false,\"signedAtMs\":1797230160847,\"portableUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.1.0/LiveBoxCaptchaTool-v2.1.0-win64.zip\",\"portableSha256\":\"fd8584ad2005d36aa61b0f55f2db072450530a2e7d286fa7e9970d1a7a6c080f\"}",
+  "signature": "MEQCIBEXrudJNxatEGg0T8vvGAxumXbCt1O5ulTlT5bLXnDzAiAyH6CNrkRgMDzOsgh2MN/innF6EHxCK+wdIw+pj5vHPw==",
+  "portableUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.1.0/LiveBoxCaptchaTool-v2.1.0-win64.zip",
+  "portableSha256": "fd8584ad2005d36aa61b0f55f2db072450530a2e7d286fa7e9970d1a7a6c080f"
 }
