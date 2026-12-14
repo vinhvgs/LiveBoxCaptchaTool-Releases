@@ -1,9 +1,9 @@
 {
-  "version": "2.0.5",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.5/LiveBoxCaptchaTool-Setup-v2.0.5.exe",
-  "sha256": "e2f44ad6ac5e6e1d2cada2a9ac333d71f3217d6b91bbc56e8bc15c69774daaf9",
-  "releaseNotes": "LiveBox CAPTCHA Solver v2.0.5\n- Sửa hiển thị bản quyền: key không có hạn ghi \"Không giới hạn\" thay vì \"chưa kích hoạt\".\n- Hiển thị số máy đang dùng / giới hạn (ví dụ 1/50 máy).",
+  "version": "2.0.6",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.6/LiveBoxCaptchaTool-Setup-v2.0.6.exe",
+  "sha256": "e9782758f44b392591ded6029150fb3e5e5377670485e7aa2e9fa8aef4009f52",
+  "releaseNotes": "LiveBox CAPTCHA Solver v2.0.6\n- Logo/icon ứng dụng (taskbar, exe, installer, tray) đã gồm chữ \"Captcha\" màu đỏ.\n- Thêm tuỳ chọn khi bấm X: Ẩn xuống tray hoặc Thoát hẳn.\n- Tray menu: Mở LiveBox, Giải CAPTCHA, Thoát hẳn.\n- Ghi nhớ cổng CDP, chu kỳ quét và kiểu đóng.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.0.5\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.5/LiveBoxCaptchaTool-Setup-v2.0.5.exe\",\"sha256\":\"e2f44ad6ac5e6e1d2cada2a9ac333d71f3217d6b91bbc56e8bc15c69774daaf9\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.0.5\\n- Sửa hiển thị bản quyền: key không có hạn ghi \\\"Không giới hạn\\\" thay vì \\\"chưa kích hoạt\\\".\\n- Hiển thị số máy đang dùng / giới hạn (ví dụ 1/50 máy).\",\"mandatory\":false,\"signedAtMs\":1797224700291}",
-  "signature": "MEQCIDmA9ie+D6d4pCZcQuj0f97sYz2t5kP3/YdMlgkN/jDqAiBrUr4RtscdS6RparxAA4j2UhwgrNHTtaOf41gOA+muIA=="
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.0.6\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.6/LiveBoxCaptchaTool-Setup-v2.0.6.exe\",\"sha256\":\"e9782758f44b392591ded6029150fb3e5e5377670485e7aa2e9fa8aef4009f52\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.0.6\\n- Logo/icon ứng dụng (taskbar, exe, installer, tray) đã gồm chữ \\\"Captcha\\\" màu đỏ.\\n- Thêm tuỳ chọn khi bấm X: Ẩn xuống tray hoặc Thoát hẳn.\\n- Tray menu: Mở LiveBox, Giải CAPTCHA, Thoát hẳn.\\n- Ghi nhớ cổng CDP, chu kỳ quét và kiểu đóng.\",\"mandatory\":false,\"signedAtMs\":1797225058772}",
+  "signature": "MEUCIQDySo7Tei02WZDJRFj7bxCYgj7glcPcLRSlyyO/eP+RiQIgTBL6F+KTqxXGQcUKvhgLE39TKLcfpmmIH/qU8r0CiS0="
 }
