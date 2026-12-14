@@ -1,9 +1,9 @@
 {
-  "version": "2.0.7",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.7/LiveBoxCaptchaTool-Setup-v2.0.7.exe",
-  "sha256": "cf33a564eed88b96de4d3cf78fe92834a0f2686d547e55716b565a1ecea23e2c",
-  "releaseNotes": "LiveBox CAPTCHA Solver v2.0.7\n- Thẻ profile bản quyền gọn kiểu LiveBoxManager: key che, trạng thái, số máy, hạn dùng; bấm để mở chi tiết.\n- Hộp thoại \"Thông tin bản quyền\" chuyên nghiệp: hiện/ẩn key, copy key/Device ID, đồng bộ máy chủ, số máy PC.",
+  "version": "2.0.8",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.8/LiveBoxCaptchaTool-Setup-v2.0.8.exe",
+  "sha256": "9835b4f01f4fb849a8afbad09310ca158dbbeb47b61a673898bac669177bf1ed",
+  "releaseNotes": "LiveBox CAPTCHA Solver v2.0.8\n- Giao diện gọn dạng thẻ card dọc giống LiveBoxManager: kết nối, tự động, bản quyền, nhật ký.\n- Cửa sổ hẹp 560px, bố cục một cột, nút và thiết lập gọn hơn.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.0.7\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.7/LiveBoxCaptchaTool-Setup-v2.0.7.exe\",\"sha256\":\"cf33a564eed88b96de4d3cf78fe92834a0f2686d547e55716b565a1ecea23e2c\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.0.7\\n- Thẻ profile bản quyền gọn kiểu LiveBoxManager: key che, trạng thái, số máy, hạn dùng; bấm để mở chi tiết.\\n- Hộp thoại \\\"Thông tin bản quyền\\\" chuyên nghiệp: hiện/ẩn key, copy key/Device ID, đồng bộ máy chủ, số máy PC.\",\"mandatory\":false,\"signedAtMs\":1797227006545}",
-  "signature": "MEYCIQC7Zfynf5Aj+KtpM/b/unzuxW4VT/07zg4b2bfqhUJWygIhAOt8s0yp5Izq3Dzo6lBOdA/j/IygeA3a+CUbefUMaZ99"
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"2.0.8\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v2.0.8/LiveBoxCaptchaTool-Setup-v2.0.8.exe\",\"sha256\":\"9835b4f01f4fb849a8afbad09310ca158dbbeb47b61a673898bac669177bf1ed\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v2.0.8\\n- Giao diện gọn dạng thẻ card dọc giống LiveBoxManager: kết nối, tự động, bản quyền, nhật ký.\\n- Cửa sổ hẹp 560px, bố cục một cột, nút và thiết lập gọn hơn.\",\"mandatory\":false,\"signedAtMs\":1797228087634}",
+  "signature": "MEQCIBkU+OcLn9UT/ov2xAUdsJQZh6HjAp4H1bg/F2g4cZkLAiAFTi5kUnM9soSKDQt9zdZKkpGvd2zY7nDDBPnf4VRw5Q=="
 }
