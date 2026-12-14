@@ -1,9 +1,9 @@
 {
-  "version": "1.3.18",
-  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.18/LiveBoxCaptchaTool-Setup-v1.3.18.exe",
-  "sha256": "36ab2a75c46c10a9a8501a870b3b68e0929029a41da75fe62ca4572c925d825b",
-  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.18\n- Căn mảnh ghép theo cạnh trái (hole.x - piece.x) thay vì tâm, khớp đúng vị trí ô khuyết.\n- ADB dùng uiautomator2 (instrumentation) trước, rồi input swipe, rồi motionevent.\n- Giữ xác minh 5 lần/2.8s, debug before/after/ui.xml, Local thuần.",
+  "version": "1.3.19",
+  "downloadUrl": "https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.19/LiveBoxCaptchaTool-Setup-v1.3.19.exe",
+  "sha256": "33312ae472cedd82351b33e67de8885fd0cf43c74697be463a5fcd1da7c7f6f3",
+  "releaseNotes": "LiveBox CAPTCHA Solver v1.3.19\n- ADB: thử uiautomator2 `drag` (giữ núm một nhịp rồi kéo) trước, sau đó mới swipe/motionevent.\n- Căn cạnh trái mảnh ghép (dx=243 ở ảnh debug), không dùng tâm.\n- Giữ xác minh 5 lần/2.8s, debug before/after/ui.xml, Local thuần.",
   "mandatory": false,
-  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.18\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.18/LiveBoxCaptchaTool-Setup-v1.3.18.exe\",\"sha256\":\"36ab2a75c46c10a9a8501a870b3b68e0929029a41da75fe62ca4572c925d825b\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.18\\n- Căn mảnh ghép theo cạnh trái (hole.x - piece.x) thay vì tâm, khớp đúng vị trí ô khuyết.\\n- ADB dùng uiautomator2 (instrumentation) trước, rồi input swipe, rồi motionevent.\\n- Giữ xác minh 5 lần/2.8s, debug before/after/ui.xml, Local thuần.\",\"mandatory\":false,\"signedAtMs\":1797218992344}",
-  "signature": "MEYCIQC10mx3iuTRC/gxOGynquwmlrNNi0mq7L36Tu8FLoJ1GwIhANAL3DYTCy1vHyKlQEvJ+e1ZdKAtNZzf6v43JYj7FhUJ"
+  "payload": "{\"app\":\"livebox-captcha-tool\",\"version\":\"1.3.19\",\"downloadUrl\":\"https://github.com/vinhvgs/LiveBoxCaptchaTool-Releases/releases/download/v1.3.19/LiveBoxCaptchaTool-Setup-v1.3.19.exe\",\"sha256\":\"33312ae472cedd82351b33e67de8885fd0cf43c74697be463a5fcd1da7c7f6f3\",\"releaseNotes\":\"LiveBox CAPTCHA Solver v1.3.19\\n- ADB: thử uiautomator2 `drag` (giữ núm một nhịp rồi kéo) trước, sau đó mới swipe/motionevent.\\n- Căn cạnh trái mảnh ghép (dx=243 ở ảnh debug), không dùng tâm.\\n- Giữ xác minh 5 lần/2.8s, debug before/after/ui.xml, Local thuần.\",\"mandatory\":false,\"signedAtMs\":1797219539146}",
+  "signature": "MEUCIGVFHZijooSjbx6Iyd+Jch1ghtb9o997bHgayfSOG65bAiEAv2ep3B2QKUVQN51+vK3dkdbvnASVTqKzX+DSJR0huQU="
 }
